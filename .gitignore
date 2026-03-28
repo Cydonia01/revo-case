@@ -1,0 +1,50 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs and temp
+*.log
+*.tmp
+
+# Git / local metadata
+.git/
+
+# Environment files (keep examples tracked)
+.env
+api/.env
+ui/.env
+!.env.example
+!api/.env.example
+!ui/.env.example
+
+# Python
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Node / frontend
+node_modules/
+ui/node_modules/
+.npm/
+.pnpm-store/
+
+# Build outputs
+dist/
+build/
+ui/dist/
+
+# Coverage
+.coverage
+htmlcov/
+coverage/
+
+# Docker overrides
+docker-compose.override.yml
